@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src https://api.github.com; manifest-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="theme-color" content="#14181a">
+<meta name="apple-mobile-web-app-title" content="Photo">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icone.png">
+<link rel="apple-touch-icon" href="icone.png">
+<link rel="stylesheet" href="style.css">
+<title>Photo naneyeCam</title>
+</head>
+<body>
+<main id="appareil" hidden>
+  <figure>
+    <img id="photo" alt="Dernière photo de la caméra" hidden>
+    <p id="vide">Aucune photo pour l’instant</p>
+  </figure>
+  <p id="etat" role="status"></p>
+  <button id="prendre">Prendre une photo</button>
+  <button id="oublier" class="discret">Changer de clé</button>
+</main>
+<form id="cle" hidden>
+  <h1>Photo naneyeCam</h1>
+  <label for="jeton">Clé d’accès GitHub</label>
+  <input id="jeton" type="password" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="github_pat_…" required>
+  <button>Enregistrer</button>
+  <p id="refus" role="alert"></p>
+  <p class="note">La clé reste sur cet appareil et n’est envoyée qu’à GitHub.</p>
+</form>
+<script src="app.js"></script>
+</body>
+</html>
